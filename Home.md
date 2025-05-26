@@ -100,22 +100,23 @@ Imágenes de los primeros 2 Grand Theft Auto:
 
 
 **Mecánicas principales**
-● **Entregas** : legales (sin bonus, sin riesgo) e ilegales (con un bonus económico,
+
+```
+● Entregas : legales (sin bonus, sin riesgo) e ilegales (con un bonus económico,
 riesgo de ser atrapado).
-● **Dinero** : se usa para mejorar la moto y desbloquear zonas nuevas de la
+● Dinero : se usa para mejorar la moto y desbloquear zonas nuevas de la
 ciudad.
-● **Policía** : Cuenta con algoritmos para encontrar al jugador e iniciar
+● Policía : Cuenta con algoritmos para encontrar al jugador e iniciar
 persecuciones.
-● **Persecuciones:** Si la policía detecta un paquete ilegal, inicia una
+● Persecuciones: Si la policía detecta un paquete ilegal, inicia una
 persecución. El jugador puede intentar huir, rendirse, o entregar el paquete
 antes de ser atrapado.
-**Progresión**
+
+Progresión 
+
 ● Inicio con una moto básica.
 ● Con el dinero, se puede acceder a mejores motos, herramientas para evadir
 la policía, y barrios nuevos.
-
-
-```
 ● Nuevos barrios se desbloquean conforme se sube de nivel o se cumplen
 objetivos.
 ```
