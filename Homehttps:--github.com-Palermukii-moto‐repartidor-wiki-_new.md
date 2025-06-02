@@ -97,11 +97,14 @@ en CABA.
 por el polo obrero, lluvia, etc.
 
 Imagen del Hotline Miami:
+
 ![image](https://github.com/user-attachments/assets/23187239-d9e2-41d9-b9e3-743d1fa81f35)
 
 
 Imágenes de los primeros 2 Grand Theft Auto:
+
 ![image](https://github.com/user-attachments/assets/4237f922-cfe5-4df8-a959-89376cbc6947)
+
 ![image](https://github.com/user-attachments/assets/9600e506-4cca-4605-8d04-4e8765876efc)
 
 
